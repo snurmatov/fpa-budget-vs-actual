@@ -1,0 +1,31 @@
+region_name,product_name,revenue_act,gm_act,gm_pct_act,gm_bud,gm_var
+Iberia,Sweet pepper,1518419.0,871453.0,57.4,1156812.0,-285359.0
+Iberia,Tomato,1323699.0,778163.0,58.8,1041957.0,-263794.0
+Iberia,Cucumber,1221120.0,738160.0,60.4,885161.0,-147000.0
+Iberia,Lettuce,860767.0,479346.0,55.7,622696.0,-143349.0
+Iberia,Onion,642876.0,332698.0,51.8,445982.0,-113284.0
+Benelux,Tomato,2252300.0,1382884.0,61.4,1451651.0,-68767.0
+Benelux,Lettuce,1393697.0,794380.0,57.0,861912.0,-67533.0
+Benelux,Cucumber,1880063.0,1172885.0,62.4,1240200.0,-67315.0
+Central and Eastern Europe,Sweet pepper,1458317.0,871850.0,59.8,931381.0,-59531.0
+"Germany, Austria, Switzerland",Tomato,1774179.0,1092981.0,61.6,1144606.0,-51624.0
+"Germany, Austria, Switzerland",Cucumber,1450428.0,916024.0,63.2,967591.0,-51567.0
+Central and Eastern Europe,Cucumber,1043802.0,646942.0,62.0,698066.0,-51125.0
+Central and Eastern Europe,Onion,575464.0,317355.0,55.1,355673.0,-38319.0
+Benelux,Sweet pepper,2634206.0,1588327.0,60.3,1625690.0,-37363.0
+Nordics,Sweet pepper,905719.0,538896.0,59.5,574011.0,-35115.0
+Benelux,Onion,1054632.0,587183.0,55.7,620757.0,-33575.0
+Nordics,Cucumber,648112.0,406789.0,62.8,439732.0,-32943.0
+"Germany, Austria, Switzerland",Lettuce,1127584.0,651343.0,57.8,684245.0,-32903.0
+"Germany, Austria, Switzerland",Onion,826771.0,455587.0,55.1,482682.0,-27095.0
+Central and Eastern Europe,Lettuce,800106.0,469217.0,58.6,495340.0,-26122.0
+Central and Eastern Europe,Tomato,1289680.0,800257.0,62.1,825220.0,-24963.0
+Nordics,Onion,362720.0,199970.0,55.1,219568.0,-19598.0
+Nordics,Tomato,809582.0,498892.0,61.6,517164.0,-18272.0
+Nordics,Lettuce,519206.0,299658.0,57.7,308816.0,-9158.0
+"Germany, Austria, Switzerland",Sweet pepper,2120712.0,1274084.0,60.1,1279707.0,-5623.0
+Central Asia,Onion,524170.0,289219.0,55.2,264629.0,24590.0
+Central Asia,Sweet pepper,1247475.0,748979.0,60.0,699776.0,49202.0
+Central Asia,Lettuce,718875.0,421338.0,58.6,371353.0,49984.0
+Central Asia,Cucumber,948564.0,593827.0,62.6,525096.0,68730.0
+Central Asia,Tomato,1130898.0,702018.0,62.1,630906.0,71112.0

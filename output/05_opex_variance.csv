@@ -1,0 +1,5 @@
+cost_centre_name,budget_eur,actual_eur,variance_eur,variance_pct
+Logistics,3244800.0,3565247.0,320447.0,9.9
+Marketing,2745600.0,2828092.0,82492.0,3.0
+Sales,6240000.0,6289401.0,49401.0,0.8
+General and administration,3744000.0,3763616.0,19616.0,0.5
