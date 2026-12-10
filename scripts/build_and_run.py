@@ -1,5 +1,5 @@
-"""Load the CSVs into SQLite, run every SQL file in /sql and export results to /output
-(the CSVs Power BI reads). Run: python scripts/build_and_run.py"""
+"""Load the CSVs into SQLite, run every SQL file in /sql and export the results to /output
+as CSV files. Run: python scripts/build_and_run.py"""
 import csv, sqlite3
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
